@@ -6,7 +6,7 @@ I'm a backend developer who loves maths, traveling, speaking clubs and cinema. I
 
 These days it's booking and online payment services in **Ruby on Rails** for a travel platform, including integrations with acquiring banks and online cash registers. Mentoring is part of the job too: **5 junior developers** so far, from the first interview to the training plan and onboarding tasks.
 
-Been to The International in Shanghai, took part in a [Dota 2 machine learning hackathon](https://github.com/eiririna/Dota2-ML-Sberbank-AI-2019), still never played a single game.
+Fun fact: been to The International in Shanghai, took part in a [Dota 2 machine learning hackathon](https://github.com/eiririna/Dota2-ML-Sberbank-AI-2019), still never played a single game.
 
 <p>
   <a href="https://www.linkedin.com/in/irina-egorova-66984723b/" target="_blank" rel="nofollow"><img alt="LinkedIn" width="36px" src="https://img.icons8.com/doodle/48/000000/linkedin--v2.png" /></a>
